@@ -164,7 +164,7 @@ resource "aws_iam_role" "e2e_tester" {
       Action    = "sts:AssumeRoleWithWebIdentity"
       Condition = {
         StringEquals = { "token.actions.githubusercontent.com:aud" = "sts.amazonaws.com" }
-        StringLike   = { "token.actions.githubusercontent.com:sub" = "repo:mohamedsorour1998/RosettaLearn:*" }
+        StringLike   = { "token.actions.githubusercontent.com:sub" = "repo:RosettaWorks/RosettaLearn:*" }
       }
     }]
   })
