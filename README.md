@@ -1,4 +1,8 @@
-# RosettaCloud — Event-Driven Interactive Learning Platform
+# Cloudling — Event-Driven Interactive Learning Platform
+
+> **Cloudling** is this platform's name since 2026-12-01. It was RosettaCloud (its AWS AIdeas 2025 entry) and then
+> RosettaLearn; RosettaCloud is now the staffing company's name. AWS resources, images and domains keep the
+> `rosettacloud` prefix, and older text in this repo still says RosettaCloud.
 
 [![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)](https://aws.amazon.com/)
 [![Angular](https://img.shields.io/badge/Angular_22-DD0031?style=for-the-badge&logo=angular&logoColor=white)](https://angular.dev/)
@@ -9,7 +13,7 @@
 [![Terraform](https://img.shields.io/badge/terraform-623CE4?style=for-the-badge&logo=terraform&logoColor=white)](https://terraform.io/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
-RosettaCloud is a production-grade, cloud-native learning platform that gives every student a **real, disposable cloud environment in the browser** — VS Code, a Docker daemon, and a Kubernetes cluster — paired with an **AI multi-agent tutor** that teaches, grades, and plans. It targets the skills that get people *hired* (Linux, Docker, Kubernetes, cloud engineering), not just certified.
+Cloudling is a production-grade, cloud-native learning platform that gives every student a **real, disposable cloud environment in the browser** — VS Code, a Docker daemon, and a Kubernetes cluster — paired with an **AI multi-agent tutor** that teaches, grades, and plans. It targets the skills that get people *hired* (Linux, Docker, Kubernetes, cloud engineering), not just certified.
 
 > **This is not a simulation.** Labs run as isolated Kubernetes pods; the AI runs entirely on **AWS-native models** (Amazon Nova via Bedrock AgentCore) — no third-party LLMs in the request path.
 
