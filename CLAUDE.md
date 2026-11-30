@@ -4,6 +4,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Read this first
 
+- **The product is Cloudling** (since 2026-12-01; formerly RosettaCloud, then RosettaLearn): repo
+  github.com/RosettaWorks/Cloudling, cloned at ~/RosettaWorks/Cloudling. AWS names keep `rosettacloud`.
 - **This repo migrated off a Python FastAPI monolith to Spring Boot microservices.** If you see
   "FastAPI", "`Backend/app/`", "EKS Auto Mode", "Karpenter", or `rosettacloud-backend` in old
   docs, diagrams, or your own memory of this project — that's **historical**, not current.
