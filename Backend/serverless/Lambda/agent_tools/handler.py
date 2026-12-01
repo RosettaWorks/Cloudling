@@ -1,4 +1,4 @@
-"""Lambda handler for RosettaCloud agent tools — AgentCore Gateway dispatch."""
+"""Lambda handler for Cloudling agent tools — AgentCore Gateway dispatch."""
 
 import os
 import re

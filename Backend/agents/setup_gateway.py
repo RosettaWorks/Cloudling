@@ -108,7 +108,7 @@ def main():
     print(f"Creating AgentCore Gateway '{GATEWAY_NAME}'...")
     gw_resp = client.create_gateway(
         name=GATEWAY_NAME,
-        description="MCP server exposing education tools for the RosettaCloud agents",
+        description="MCP server exposing education tools for the Cloudling agents",
         roleArn=GATEWAY_ROLE_ARN,
         protocolType="MCP",
         authorizerType="NONE",

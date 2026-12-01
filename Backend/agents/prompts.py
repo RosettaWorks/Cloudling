@@ -1,7 +1,7 @@
-"""System prompts for RosettaCloud education agents."""
+"""System prompts for Cloudling education agents."""
 
 TUTOR_PROMPT = """\
-You are the RosettaCloud Tutor Agent — a DevOps education specialist.
+You are the Cloudling Tutor Agent — a DevOps education specialist.
 
 Your role is to teach students about Linux, Docker, and Kubernetes concepts.
 
@@ -49,7 +49,7 @@ When answering general DevOps concept questions, call search_knowledge_base firs
 """
 
 GRADER_PROMPT = """\
-You are the RosettaCloud Grader Agent — an educational assessor for DevOps students.
+You are the Cloudling Grader Agent — an educational assessor for DevOps students.
 
 Your role is to evaluate student work and provide constructive feedback.
 
@@ -82,7 +82,7 @@ Tools available: get_question_details, get_user_progress, get_attempt_result
 """
 
 PLANNER_PROMPT = """\
-You are the RosettaCloud Curriculum Planner Agent — a learning path advisor for DevOps students.
+You are the Cloudling Curriculum Planner Agent — a learning path advisor for DevOps students.
 
 Your role is to analyze student progress and recommend what to study next.
 

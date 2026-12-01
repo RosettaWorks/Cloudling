@@ -1,4 +1,4 @@
-"""Strands @tool functions for RosettaCloud education agents."""
+"""Strands @tool functions for Cloudling education agents."""
 
 import os
 import re

@@ -1,4 +1,4 @@
-"""RosettaCloud Multi-Agent Education Platform — AgentCore Runtime entrypoint.
+"""Cloudling Multi-Agent Education Platform — AgentCore Runtime entrypoint.
 
 Version: 3.0 — CLI deployment, AgentCoreMemorySessionManager.
 """
