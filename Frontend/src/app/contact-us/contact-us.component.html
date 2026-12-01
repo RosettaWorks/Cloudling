@@ -3,8 +3,7 @@
   <div class="container text-center py-5">
     <h1 class="display-4 mb-3 animate-fade-in-down">Get In Touch</h1>
     <p class="lead mb-4 animate-fade-in">
-      We're here to help with any questions about our courses, platform, or
-      services
+      Questions about Cloudling or one of its labs? Write to us.
     </p>
   </div>
 </div>
@@ -16,24 +15,16 @@
     <div class="col-lg-7">
       <div class="contact-form-container animate-on-scroll" id="contact-form">
         <h2 class="section-title">Contact Us</h2>
+        <p class="mb-4">
+          This form opens your email app with your message, addressed to
+          {{ contactEmail }}. Send it from there.
+        </p>
 
-        <!-- Success message -->
         @if (formSuccess) {
-          <div
-            class="alert alert-success animate-fade-in mb-4"
-            >
+          <div class="alert alert-success animate-fade-in mb-4">
             <i class="bi bi-check-circle-fill me-2"></i>
-            <strong>Thank you for your message!</strong> We've received your
-            inquiry and will get back to you soon.
-          </div>
-        }
-
-        <!-- Error message -->
-        @if (formError) {
-          <div class="alert alert-danger animate-fade-in mb-4">
-            <i class="bi bi-exclamation-triangle-fill me-2"></i>
-            <strong>Oops!</strong> There was a problem sending your message.
-            Please try again later.
+            <strong>Your email app should now be open with your message.</strong>
+            Send it from there. If nothing opened, write to {{ contactEmail }} directly.
           </div>
         }
 
@@ -256,7 +247,7 @@
                           >
                           @if (!formSubmitted) {
                             <span>
-                              <i class="bi bi-send me-2"></i>Send Message
+                              <i class="bi bi-envelope me-2"></i>Write the email
                             </span>
                           }
                           @if (formSubmitted) {
@@ -266,257 +257,52 @@
                                 role="status"
                                 aria-hidden="true"
                               ></span>
-                              Sending...
+                              Opening your email app...
                             </span>
                           }
                         </button>
                       </div>
                     </div>
                   </form>
-                </div>
-              </div>
+      </div>
+    </div>
 
-              <!-- Contact Information and Support Options -->
-              <div class="col-lg-5">
-                <div class="contact-info-container animate-on-scroll">
-                  <h2 class="section-title">Support Options</h2>
+    <!-- How to reach us -->
+    <div class="col-lg-5">
+      <div class="contact-info-container animate-on-scroll">
+        <h2 class="section-title">How to Reach Us</h2>
+        <div class="contact-info-items">
+          <div class="contact-info-item">
+            <div class="icon-container">
+              <i class="bi bi-envelope"></i>
+            </div>
+            <div class="info-content">
+              <h3>Email</h3>
+              <p>For help with a lab, your account, or anything else about Cloudling.</p>
+              <a [href]="'mailto:' + contactEmail" class="info-link">{{ contactEmail }}</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="icon-container">
+              <i class="bi bi-geo-alt"></i>
+            </div>
+            <div class="info-content">
+              <h3>Where we are</h3>
+              <p>
+                Cloudling is built by RosettaWorks and run from Cairo, Egypt. There is
+                no office to visit.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 
-                  <div class="contact-info-items">
-                    <div class="contact-info-item">
-                      <div class="icon-container">
-                        <i class="bi bi-headset"></i>
-                      </div>
-                      <div class="info-content">
-                        <h3>Technical Support</h3>
-                        <p>
-                          Need help with your course? Our technical support team is
-                          available 24/7.
-                        </p>
-                        <a href="mailto:support@rosettacloud.app" class="info-link">
-                          <i class="bi bi-envelope-fill me-2"></i
-                            >support&#64;rosettacloud.app
-                          </a>
-                        </div>
-                      </div>
-
-                      <div class="contact-info-item">
-                        <div class="icon-container">
-                          <i class="bi bi-credit-card"></i>
-                        </div>
-                        <div class="info-content">
-                          <h3>Billing Inquiries</h3>
-                          <p>
-                            Questions about billing, refunds, or subscription plans? Our
-                            billing team can help.
-                          </p>
-                          <a href="mailto:billing@rosettacloud.app" class="info-link">
-                            <i class="bi bi-envelope-fill me-2"></i
-                              >billing&#64;rosettacloud.app
-                            </a>
-                          </div>
-                        </div>
-
-                        <div class="contact-info-item">
-                          <div class="icon-container">
-                            <i class="bi bi-building"></i>
-                          </div>
-                          <div class="info-content">
-                            <h3>Enterprise Solutions</h3>
-                            <p>
-                              Looking for corporate training or custom learning solutions for
-                              your organization?
-                            </p>
-                            <a href="mailto:enterprise@rosettacloud.app" class="info-link">
-                              <i class="bi bi-envelope-fill me-2"></i
-                                >enterprise&#64;rosettacloud.app
-                              </a>
-                              <a href="tel:+20227549870" class="info-link">
-                                <i class="bi bi-telephone-fill me-2"></i>+20 2 2754 9870
-                              </a>
-                            </div>
-                          </div>
-
-                          <div class="contact-info-item">
-                            <div class="icon-container">
-                              <i class="bi bi-briefcase"></i>
-                            </div>
-                            <div class="info-content">
-                              <h3>Careers</h3>
-                              <p>
-                                Interested in joining our team? Explore current openings or send
-                                your CV.
-                              </p>
-                              <a href="mailto:careers@rosettacloud.app" class="info-link">
-                                <i class="bi bi-envelope-fill me-2"></i
-                                  >careers&#64;rosettacloud.app
-                                </a>
-                                <a href="/careers" class="btn btn-sm btn-outline-primary mt-2"
-                                  >View Open Positions</a
-                                  >
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-
-                      <!-- Office Locations Section -->
-                      <div class="office-locations my-5 pt-5 animate-on-scroll" id="locations">
-                        <h2 class="section-title text-center mb-5">Our Offices</h2>
-
-                        <!-- Location tabs -->
-                        <div class="location-tabs mb-4">
-                          <div class="row justify-content-center">
-                            <div class="col-md-8">
-                              <div class="d-flex flex-wrap justify-content-center">
-                                @for (location of officeLocations; track location) {
-                                  <button
-                                    class="location-tab-btn"
-                                    [class.active]="selectedLocation.id === location.id"
-                                    (click)="selectLocation(location)"
-                                    >
-                                    <i class="bi bi-geo-alt me-2"></i>{{ location.city }}
-                                  </button>
-                                }
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-
-                        <!-- Location details -->
-                        <div class="row g-4 align-items-center">
-                          <div class="col-lg-6">
-                            <div class="location-details">
-                              <div class="location-header">
-                                <h3>{{ selectedLocation.city }}, {{ selectedLocation.country }}</h3>
-                              </div>
-
-                              <div class="location-info">
-                                <div class="info-row">
-                                  <i class="bi bi-geo-alt-fill"></i>
-                                  <span>{{ selectedLocation.address }}</span>
-                                </div>
-                                <div class="info-row">
-                                  <i class="bi bi-telephone-fill"></i>
-                                  <a [href]="'tel:' + selectedLocation.phone">{{
-                                    selectedLocation.phone
-                                  }}</a>
-                                </div>
-                                <div class="info-row">
-                                  <i class="bi bi-envelope-fill"></i>
-                                  <a [href]="'mailto:' + selectedLocation.email">{{
-                                    selectedLocation.email
-                                  }}</a>
-                                </div>
-                                <div class="info-row">
-                                  <i class="bi bi-clock-fill"></i>
-                                  <span>{{ selectedLocation.hours }}</span>
-                                </div>
-                              </div>
-
-                              <div class="location-actions mt-4">
-                                <a
-                                  [href]="selectedLocation.mapUrl"
-                                  target="_blank"
-                                  class="btn btn-primary"
-                                  >
-                                  <i class="bi bi-map me-2"></i>View on Map
-                                </a>
-                                <a
-                                  [href]="'mailto:' + selectedLocation.email"
-                                  class="btn btn-outline-primary ms-3"
-                                  >
-                                  <i class="bi bi-envelope me-2"></i>Email This Office
-                                </a>
-                              </div>
-                            </div>
-                          </div>
-
-                          <div class="col-lg-6">
-                            <div class="map-container">
-                              <iframe
-                                width="100%"
-                                height="450"
-            style="
-              border: 0;
-              border-radius: 1rem;
-              box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.1);
-            "
-                                loading="lazy"
-                                allowfullscreen
-                                referrerpolicy="no-referrer-when-downgrade"
-                                [src]="selectedLocation.mapUrl | safeUrl"
-                                >
-                              </iframe>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-
-                      <!-- FAQ Section -->
-                      <div class="row">
-                        <div class="col-12">
-                          <app-faq
-                            [faqItems]="faqItems"
-                            title="Frequently Asked Questions"
-                          ></app-faq>
-                        </div>
-                      </div>
-
-                      <!-- Social Media Section -->
-                      <div class="social-section my-5 animate-on-scroll">
-                        <h2 class="section-title text-center mb-5">Connect With Us</h2>
-
-                        <div class="social-container text-center">
-                          <p class="mb-4">
-                            Follow us on social media for updates, educational content, and more
-                          </p>
-
-                          <div class="social-icons">
-                            <a
-                              href="https://facebook.com/rosettacloud"
-                              class="social-icon facebook"
-                              target="_blank"
-                              >
-                              <i class="bi bi-facebook"></i>
-                            </a>
-                            <a
-                              href="https://twitter.com/rosettacloud"
-                              class="social-icon twitter"
-                              target="_blank"
-                              >
-                              <i class="bi bi-twitter"></i>
-                            </a>
-                            <a
-                              href="https://instagram.com/rosettacloud"
-                              class="social-icon instagram"
-                              target="_blank"
-                              >
-                              <i class="bi bi-instagram"></i>
-                            </a>
-                            <a
-                              href="https://linkedin.com/company/rosettacloud"
-                              class="social-icon linkedin"
-                              target="_blank"
-                              >
-                              <i class="bi bi-linkedin"></i>
-                            </a>
-                            <a
-                              href="https://youtube.com/c/rosettacloud"
-                              class="social-icon youtube"
-                              target="_blank"
-                              >
-                              <i class="bi bi-youtube"></i>
-                            </a>
-                          </div>
-
-                          <p class="mt-4">
-                            Subscribe to our newsletter for the latest course updates and special
-                            offers
-                          </p>
-                          <a routerLink="/subscribe" class="btn btn-outline-primary">
-                            <i class="bi bi-envelope-paper me-2"></i>Subscribe to Newsletter
-                          </a>
-                        </div>
-                      </div>
-                    </div>
+  <!-- FAQ Section -->
+  <div class="row mt-5">
+    <div class="col-12">
+      <app-faq [faqItems]="faqItems" title="Frequently Asked Questions"></app-faq>
+    </div>
+  </div>
+</div>

@@ -28,7 +28,7 @@ export class TermsOfServiceComponent implements OnInit {
   lastUpdated = 'May 10, 2024';
   effectiveDate = 'June 1, 2024';
   showBackToTop = false;
-  contactEmail = 'legal@rosettacloud.app';
+  contactEmail = 'sorour@rosettacloud.ai';
 
   // Table of contents items
   tocItems = [

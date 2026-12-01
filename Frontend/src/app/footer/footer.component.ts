@@ -14,27 +14,12 @@ import { ScrollService } from '../services/scroll.service';
 export class FooterComponent {
   year: number = new Date().getFullYear();
 
-  // Social media links
+  // Only accounts that exist: the founder's LinkedIn (Cloudling has no social accounts of its own)
   socialLinks = [
     {
-      icon: 'bi-twitter',
-      url: 'https://twitter.com/rosettacloud',
-      label: 'Twitter',
-    },
-    {
       icon: 'bi-linkedin',
-      url: 'https://linkedin.com/company/rosettacloud',
-      label: 'LinkedIn',
-    },
-    {
-      icon: 'bi-instagram',
-      url: 'https://instagram.com/rosettacloud',
-      label: 'Instagram',
-    },
-    {
-      icon: 'bi-youtube',
-      url: 'https://youtube.com/c/rosettacloud',
-      label: 'YouTube',
+      url: 'https://www.linkedin.com/in/mohamedsorour1998/',
+      label: 'LinkedIn (founder)',
     },
   ];
 

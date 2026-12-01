@@ -6,24 +6,12 @@ import {
   FormGroup,
   Validators,
 } from '@angular/forms';
-import { SafeUrlPipe } from '../pipes/safe-url.pipe';
 import { FaqComponent, FaqItem } from '../faq/faq.component';
-
-interface OfficeLocation {
-  id: string;
-  city: string;
-  country: string;
-  address: string;
-  phone: string;
-  email: string;
-  hours: string;
-  mapUrl: string;
-}
 
 @Component({
   selector: 'app-contact-us',
   standalone: true,
-  imports: [ReactiveFormsModule, SafeUrlPipe, FaqComponent],
+  imports: [ReactiveFormsModule, FaqComponent],
   templateUrl: './contact-us.component.html',
   changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './contact-us.component.scss',
@@ -34,75 +22,29 @@ export class ContactUsComponent implements OnInit {
   formSuccess = false;
   formError = false;
 
-  // Locations data
-  officeLocations: OfficeLocation[] = [
-    {
-      id: 'cairo',
-      city: 'Cairo',
-      country: 'Egypt',
-      address: '123 Digital Avenue, Maadi, Cairo',
-      phone: '+20 2 2754 9876',
-      email: 'cairo@rosettacloud.app',
-      hours: 'Sunday - Thursday: 9:00 AM - 5:00 PM',
-      mapUrl: 'https://maps.google.com/?q=Cairo,Egypt',
-    },
-    {
-      id: 'dubai',
-      city: 'Dubai',
-      country: 'UAE',
-      address: '456 Innovation Tower, Sheikh Zayed Road, Dubai',
-      phone: '+971 4 123 4567',
-      email: 'dubai@rosettacloud.app',
-      hours: 'Sunday - Thursday: 9:00 AM - 6:00 PM',
-      mapUrl: 'https://maps.google.com/?q=Dubai,UAE',
-    },
-    {
-      id: 'riyadh',
-      city: 'Riyadh',
-      country: 'Saudi Arabia',
-      address: '789 Digital District, King Fahd Road, Riyadh',
-      phone: '+966 11 987 6543',
-      email: 'riyadh@rosettacloud.app',
-      hours: 'Sunday - Thursday: 8:00 AM - 4:00 PM',
-      mapUrl: 'https://maps.google.com/?q=Riyadh,Saudi+Arabia',
-    },
-  ];
-
-  // Selected location state
-  selectedLocation: OfficeLocation;
+  // The one address that reaches a person (the owner's mailbox)
+  readonly contactEmail = 'sorour@rosettacloud.ai';
 
   // FAQs data
   faqItems: FaqItem[] = [
     {
-      question: 'How can I get technical support for my course?',
+      question: 'How do I get help with a lab?',
       answer:
-        'For technical support with any course, please email support@rosettacloud.app with your course name and a detailed description of the issue. Our support team is available 24/7 and will respond within 24 hours.',
+        'Email sorour@rosettacloud.ai with the lab you were in and what happened. A person reads every message.',
     },
     {
-      question: 'Can I request a refund for a course?',
+      question: 'Do I pay for Cloudling?',
       answer:
-        "Yes, we offer a 30-day money-back guarantee on all our courses. If you're not satisfied with your purchase, you can request a refund within 30 days by contacting our support team at refunds@rosettacloud.app.",
+        'Cloudling takes no payments today, so there is nothing to buy or refund.',
     },
     {
-      question: 'How do I become an instructor on Cloudling?',
+      question: 'Who runs Cloudling?',
       answer:
-        'To become an instructor, please fill out the application form at rosettacloud.app/become-instructor or email us at instructors@rosettacloud.app with your CV, areas of expertise, and a sample course outline.',
-    },
-    {
-      question: 'Do you offer corporate training solutions?',
-      answer:
-        "Yes, we provide customized corporate training programs. Contact our enterprise team at enterprise@rosettacloud.app or call +20 2 2754 9870 to discuss your organization's specific needs.",
-    },
-    {
-      question: 'Are courses available in multiple languages?',
-      answer:
-        "Many of our courses are available in Arabic, English, and French. You can filter courses by language on our course catalog page. We're continuously expanding our multilingual content.",
+        'Cloudling is built by RosettaWorks, founded by Mohamed Sorour, a senior DevOps engineer in Cairo, Egypt. It was first built as RosettaCloud, an AWS AIdeas 2025 top-50 finalist.',
     },
   ];
 
   constructor(private fb: FormBuilder) {
-    // Initialize with first location
-    this.selectedLocation = this.officeLocations[0];
 
     // Initialize form
     this.contactForm = this.fb.group({
@@ -122,35 +64,30 @@ export class ContactUsComponent implements OnInit {
     this.addScrollAnimations();
   }
 
-  // Select a location
-  selectLocation(location: OfficeLocation): void {
-    this.selectedLocation = location;
-  }
-
   // Form submission
   onSubmit(): void {
     this.formSubmitted = true;
-
     if (this.contactForm.valid) {
-      // Simulate API call with setTimeout
-      setTimeout(() => {
-        // Simulating successful submission (in real app, this would be an API call)
-        this.formSuccess = true;
-        this.formError = false;
-        this.formSubmitted = false;
-        this.contactForm.reset();
-
-        // Reset form state after 5 seconds
-        setTimeout(() => {
-          this.formSuccess = false;
-        }, 5000);
-      }, 1500);
+      // No backend takes messages: open the visitor's email app with the message, addressed to a
+      // person, instead of pretending it was sent.
+      const v = this.contactForm.value;
+      const body = [v.message, '', `From: ${v.name} <${v.email}>`, v.phone ? `Phone: ${v.phone}` : '']
+        .filter((line, i, all) => line !== '' || i < all.length - 1)
+        .join('\n');
+      const url = `mailto:${this.contactEmail}?subject=${encodeURIComponent(v.subject)}&body=${encodeURIComponent(body)}`;
+      if (typeof window !== 'undefined') {
+        window.location.href = url;
+      }
+      this.formSuccess = true;
+      this.formError = false;
+      this.formSubmitted = false;
     } else {
       // Mark all fields as touched to trigger validation messages
       Object.keys(this.contactForm.controls).forEach((key) => {
         const control = this.contactForm.get(key);
         control?.markAsTouched();
       });
+      this.formSubmitted = false;
     }
   }
 
