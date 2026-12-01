@@ -40,7 +40,7 @@ resource "aws_cognito_user_pool" "main" {
 
   verification_message_template {
     default_email_option = "CONFIRM_WITH_CODE"
-    email_subject        = "RosettaCloud — verify your email"
+    email_subject        = "Cloudling — verify your email"
     email_message        = "Your verification code is {####}"
   }
 
