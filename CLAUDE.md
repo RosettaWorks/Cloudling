@@ -19,6 +19,16 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - **Never `git add .`** — the repo has untracked scratch (`docs/`, `image copy*.png`, backups,
   `__pycache__/`). Stage explicit paths.
 - **Keep CI green** — reproduce a workflow's gate locally before pushing when you can.
+- **Unit tests on Node 25 or later:** Node's own `localStorage` shadows jsdom's and about half the
+  specs fail. Run them as `NODE_OPTIONS=--no-experimental-webstorage npx ng test --watch=false`
+  (CI uses Node 24, which doesn't need it).
+- **Some pushes deploy live:** a change under `Backend/agents/` runs `agent-deploy` (`agentcore launch`
+  onto the live runtime) and one under `Backend/serverless/Lambda/` runs `lambda-deploy`. For a
+  text-only change there, push with `[skip ci]` and say why. `agent-deploy` signs in with
+  `github-actions-role`, which doesn't trust this repository; widening it is the owner's call (it can
+  create IAM roles).
+- **Never `terraform apply` the shared environment:** its state is empty, because the live roles were
+  made out of band. Change a live role directly, then make the `.tf` match.
 - AIdeas/hackathon competition and business-strategy notes live in `docs/aideas-notes.md`
   (gitignored, local-only) — not part of this file.
 

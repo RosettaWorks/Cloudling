@@ -22,6 +22,18 @@ Cloudling is a production-grade, cloud-native learning platform that gives every
 
 ---
 
+## Where things stand (2026-12-01)
+
+- **Not running for the public.** There is no EKS cluster and no Cognito user pool. CI tests every
+  change; the frontend deploy builds the image, pushes it to ECR, and runs it on a throwaway k3s
+  cluster inside the GitHub Actions runner.
+- **Still live in AWS** (us-east-1): the AgentCore runtime `rosettacloud_education_agent` (last
+  deployed 2026-07-02, so it still introduces itself as RosettaCloud) and the Lambdas `agent_tools`
+  and `document_indexer`.
+- **Operator:** RosettaWorks, as the Terms of Service and the privacy policy say.
+- **Repository:** github.com/RosettaWorks/Cloudling. Its AWS roles trust GitHub's immutable OIDC
+  subject `repo:RosettaWorks@363134384/Cloudling@1014000514:*`.
+
 ## Table of Contents
 
 - [What It Solves](#what-it-solves)
