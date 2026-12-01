@@ -1,8 +1,9 @@
 # AGENTS.md — Cloudling (agent handoff / current state)
 
 > **Cloudling** is this platform's name since 2026-12-01. It was RosettaCloud (its AWS AIdeas 2025 entry) and then
-> RosettaLearn; RosettaCloud is now the staffing company's name. AWS resources, images and domains keep the
-> `rosettacloud` prefix, and older text in this repo still says RosettaCloud.
+> RosettaLearn; Cloudling is now the staffing company's name. AWS resources, images and domains keep the
+> `rosettacloud` prefix. The Terms of Service, the privacy policy and the footer's copyright line still name
+> RosettaCloud as the party until the owner decides which entity operates Cloudling.
 
 > Authoritative, **tracked** context for AI agents (Claude Code et al.) working in this repo.
 > Per-directory `AGENTS.md` files add local detail. (`CLAUDE.md` at the root is **gitignored**
@@ -11,7 +12,7 @@
 
 ## What this is
 
-RosettaCloud — an event-driven learning platform: an Angular SPA, a set of Spring Boot (Java)
+Cloudling — an event-driven learning platform: an Angular SPA, a set of Spring Boot (Java)
 REST microservices, an Amazon Bedrock AgentCore multi-agent tutor, and interactive in-browser
 lab pods (code-server + Kind) on Kubernetes. Deployed on AWS.
 

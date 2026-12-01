@@ -5,7 +5,7 @@
 
 ## What this is
 
-Platform infra for RosettaCloud: **Terraform IaC** (`Terraform/`), **Kubernetes manifests**
+Platform infra for Cloudling: **Terraform IaC** (`Terraform/`), **Kubernetes manifests**
 (`K8S/`) including **Istio strangler routing**, the **`interactive-labs/`** lab-pod image
 (code-server + Docker-in-Docker + Kind), and **CI/CD security scanning** (`security.yml`).
 

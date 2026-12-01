@@ -1,4 +1,4 @@
-# AGENTS.md — RosettaCloud Frontend (agent handoff)
+# AGENTS.md — Cloudling Frontend (agent handoff)
 
 > Concise, tracked context for AI agents working in the Angular SPA.
 > Root context: [`../AGENTS.md`](../AGENTS.md). Migration plan: `ANGULAR-22-MIGRATION-AND-API-CUTOVER-PLAN.md`.

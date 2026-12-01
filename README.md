@@ -1,8 +1,9 @@
 # Cloudling — Event-Driven Interactive Learning Platform
 
 > **Cloudling** is this platform's name since 2026-12-01. It was RosettaCloud (its AWS AIdeas 2025 entry) and then
-> RosettaLearn; RosettaCloud is now the staffing company's name. AWS resources, images and domains keep the
-> `rosettacloud` prefix, and older text in this repo still says RosettaCloud.
+> RosettaLearn; Cloudling is now the staffing company's name. AWS resources, images and domains keep the
+> `rosettacloud` prefix. The Terms of Service, the privacy policy and the footer's copyright line still name
+> RosettaCloud as the party until the owner decides which entity operates Cloudling.
 
 [![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)](https://aws.amazon.com/)
 [![Angular](https://img.shields.io/badge/Angular_22-DD0031?style=for-the-badge&logo=angular&logoColor=white)](https://angular.dev/)
@@ -50,7 +51,7 @@ Traditional learning platforms hit three walls:
 - **Content ≠ competence** — videos and quizzes don't build the muscle memory of running real commands against real infrastructure.
 - **Slow, generic feedback** — learners wait, and get feedback that doesn't know what they actually did.
 
-RosettaCloud answers each with a cloud-native, event-driven design:
+Cloudling answers each with a cloud-native, event-driven design:
 
 - **~6–10 second** lab provisioning (pod ready) instead of multi-minute VM setups.
 - **Real infrastructure per student** — a Dockerized VS Code plus a Kubernetes-in-Docker cluster, isolated per namespace.
@@ -82,7 +83,7 @@ Amazon **Cognito** authentication (email verification, JWT), with weekly free-ti
 
 ## Platform Architecture
 
-RosettaCloud is a **strangler-fig microservices** system: an Angular SPA behind CloudFront, a JWT-authorized API Gateway, an Istio path-router fanning out to one Spring Boot service per domain, an AgentCore AI plane, and Kubernetes-provisioned lab pods.
+Cloudling is a **strangler-fig microservices** system: an Angular SPA behind CloudFront, a JWT-authorized API Gateway, an Istio path-router fanning out to one Spring Boot service per domain, an AgentCore AI plane, and Kubernetes-provisioned lab pods.
 
 ```mermaid
 graph TB
@@ -294,7 +295,7 @@ Account `339712964409` · region `us-east-1` · ECR repos `rosettacloud-*`.
 ## Repository Structure
 
 ```
-RosettaCloud/
+Cloudling/
 ├── Frontend/           # Angular 22 SPA (Vitest, Playwright, ESLint) + hardened nginx Dockerfile
 ├── Backend-Java/       # Spring Boot 4 / Java 25 microservices (the live API)
 │   ├── user-service/  lab-service/  question-service/  chat-service/  analytics-service/
@@ -321,8 +322,8 @@ Each working directory has its own **`AGENTS.md`** with build/test commands and 
 **Prerequisites:** Node ≥ 24.15 (nvm), JDK 25 (Corretto), an AWS account with Bedrock (Nova/Titan) enabled, and AWS CLI v2. (Docker/k3s image builds happen in CI.)
 
 ```bash
-git clone https://github.com/mohamedsorour1998/RosettaCloud.git
-cd RosettaCloud
+git clone https://github.com/RosettaWorks/Cloudling.git
+cd Cloudling
 ```
 
 **Frontend (Angular 22):**

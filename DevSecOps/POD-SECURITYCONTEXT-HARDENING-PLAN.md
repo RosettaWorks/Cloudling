@@ -1,4 +1,4 @@
-# Pod / Container `securityContext` Hardening Plan — RosettaCloud Kubernetes Workloads
+# Pod / Container `securityContext` Hardening Plan — Cloudling Kubernetes Workloads
 
 **Status:** Proposed
 **Owner:** Platform / DevSecOps
@@ -11,7 +11,7 @@
 
 ### 1.1 Executive summary
 
-Every RosettaCloud workload today runs with the Kubernetes **default security context**: containers run as **UID 0 (root)**, with a **writable root filesystem**, **all default Linux capabilities**, **no seccomp profile**, and **privilege escalation allowed**. The five Spring Boot services (`user`, `lab`, `question`, `chat`, `analytics`) inherit this from an `amazoncorretto:25` base image that declares **no `USER`**. The runtime‑created interactive‑lab pods are worse: `Fabric8LabProvisioner.createPod()` explicitly sets **`privileged: true` + `runAsUser: 0`** with **no resource limits**, **no NetworkPolicy**, and the **default ServiceAccount token auto‑mounted** — all in the **same `dev` namespace** as the platform services.
+Every Cloudling workload today runs with the Kubernetes **default security context**: containers run as **UID 0 (root)**, with a **writable root filesystem**, **all default Linux capabilities**, **no seccomp profile**, and **privilege escalation allowed**. The five Spring Boot services (`user`, `lab`, `question`, `chat`, `analytics`) inherit this from an `amazoncorretto:25` base image that declares **no `USER`**. The runtime‑created interactive‑lab pods are worse: `Fabric8LabProvisioner.createPod()` explicitly sets **`privileged: true` + `runAsUser: 0`** with **no resource limits**, **no NetworkPolicy**, and the **default ServiceAccount token auto‑mounted** — all in the **same `dev` namespace** as the platform services.
 
 This plan brings the five services to **Pod Security Standards (PSS) `restricted`** compliance (plus `readOnlyRootFilesystem`, which exceeds `restricted` and satisfies NSA/CISA + CIS + Trivy KSV014), isolates the necessarily‑privileged lab pods into a **dedicated namespace with least privilege, quotas, and network isolation**, enforces **Pod Security Admission** and **default‑deny NetworkPolicies**, and wires a **Trivy misconfig regression gate** into CI so the fixes cannot silently regress.
 

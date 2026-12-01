@@ -31,7 +31,7 @@ export class CompareComponent implements OnInit {
     kodekloud: {
       slug: 'kodekloud',
       competitorName: 'KodeKloud',
-      headline: 'RosettaCloud vs KodeKloud',
+      headline: 'Cloudling vs KodeKloud',
       subheadline: 'KodeKloud hands you a shared sandbox. We provision a dedicated cluster — from scratch, every session.',
       rows: [
         { dimension: 'Environment type', competitor: 'Pre-existing shared K8s sandbox you log into', rosetta: 'Fresh dedicated cluster provisioned from scratch per session', winner: 'us' },
@@ -44,13 +44,13 @@ export class CompareComponent implements OnInit {
         { dimension: 'Content breadth', competitor: '1,280 labs, 180+ courses', rosetta: 'Focused curriculum growing weekly', winner: 'them' },
         { dimension: 'Community & reputation', competitor: 'Established, 1M+ learners', rosetta: 'Early stage — AIdeas Top 50, growing', winner: 'them' },
       ],
-      verdict: 'KodeKloud is the gold standard for existing DevOps learning. But even KodeKloud gives students shared, pre-existing environments. RosettaCloud provisions a fresh, dedicated Kind cluster + full Docker daemon + VS Code per student, per session. And while KodeKloud\'s AI validates your step after you complete it, RosettaCloud\'s hint-first tutor guides your thinking before you attempt — the difference between training for an exam and developing real instincts.',
+      verdict: 'KodeKloud is the gold standard for existing DevOps learning. But even KodeKloud gives students shared, pre-existing environments. Cloudling provisions a fresh, dedicated Kind cluster + full Docker daemon + VS Code per student, per session. And while KodeKloud\'s AI validates your step after you complete it, Cloudling\'s hint-first tutor guides your thinking before you attempt — the difference between training for an exam and developing real instincts.',
     },
     'skill-builder': {
       slug: 'skill-builder',
       competitorName: 'AWS Skill Builder',
-      headline: 'RosettaCloud vs AWS Skill Builder',
-      subheadline: 'Skill Builder teaches you to pass the exam. RosettaCloud teaches you to do the job.',
+      headline: 'Cloudling vs AWS Skill Builder',
+      subheadline: 'Skill Builder teaches you to pass the exam. Cloudling teaches you to do the job.',
       rows: [
         { dimension: 'Primary goal', competitor: 'AWS certification exam preparation', rosetta: 'Employable SWE, DevOps, and cloud engineering skills', winner: 'us' },
         { dimension: 'Hands-on format', competitor: 'Step-by-step AWS console walkthroughs', rosetta: 'Real kubectl, docker run in your own dedicated cluster', winner: 'us' },
@@ -62,13 +62,13 @@ export class CompareComponent implements OnInit {
         { dimension: 'Brand recognition', competitor: 'Official AWS platform', rosetta: 'Independent, AIdeas Top-50 finalist', winner: 'them' },
         { dimension: 'Certification prep', competitor: 'Purpose-built for AWS certs', rosetta: 'Not a cert-prep platform', winner: 'them' },
       ],
-      verdict: 'AWS Skill Builder is excellent for passing AWS certification exams. But passing a cert does not equal being able to do the job. Employers in technical interviews test CLI proficiency — kubectl apply, docker build, helm install — not which menu item you clicked in the AWS console. RosettaCloud builds the muscle memory that shows up in day-one performance on the job.',
+      verdict: 'AWS Skill Builder is excellent for passing AWS certification exams. But passing a cert does not equal being able to do the job. Employers in technical interviews test CLI proficiency — kubectl apply, docker build, helm install — not which menu item you clicked in the AWS console. Cloudling builds the muscle memory that shows up in day-one performance on the job.',
     },
     coursera: {
       slug: 'coursera',
       competitorName: 'Coursera',
-      headline: 'RosettaCloud vs Coursera',
-      subheadline: 'Coursera teaches you about Docker. RosettaCloud puts you inside a Docker container.',
+      headline: 'Cloudling vs Coursera',
+      subheadline: 'Coursera teaches you about Docker. Cloudling puts you inside a Docker container.',
       rows: [
         { dimension: 'Learning format', competitor: 'Video lectures + multiple choice quizzes', rosetta: 'Hands-on labs with real commands and automated grading', winner: 'us' },
         { dimension: 'Docker/K8s practice', competitor: 'Video demos, Qwiklabs (external platform)', rosetta: 'Real Docker daemon + Kind cluster per student', winner: 'us' },
@@ -79,7 +79,7 @@ export class CompareComponent implements OnInit {
         { dimension: 'Course breadth', competitor: '10,000+ courses across all domains', rosetta: 'Focused: SWE, DevOps, cloud engineering', winner: 'them' },
         { dimension: 'Brand recognition', competitor: '197M registered learners', rosetta: 'Early stage — AIdeas Top-50 finalist', winner: 'them' },
       ],
-      verdict: 'Coursera democratises access to content. But 10,000 courses is also 10,000 ways to procrastinate. And a Coursera certificate means you watched the videos — not that you can run kubectl. RosettaCloud has a focused curriculum where every question requires you to type the right command and the system verifies it automatically. Passive beats active every time in knowledge retention. Active beats passive every time.',
+      verdict: 'Coursera democratises access to content. But 10,000 courses is also 10,000 ways to procrastinate. And a Coursera certificate means you watched the videos — not that you can run kubectl. Cloudling has a focused curriculum where every question requires you to type the right command and the system verifies it automatically. Passive beats active every time in knowledge retention. Active beats passive every time.',
     },
   };
 

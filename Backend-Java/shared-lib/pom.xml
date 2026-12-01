@@ -11,7 +11,7 @@
     </parent>
 
     <artifactId>shared-lib</artifactId>
-    <name>RosettaCloud Shared Library</name>
+    <name>Cloudling Shared Library</name>
     <description>Cross-cutting platform starter: error model, Cognito JWT security, AWS clients, common utilities</description>
 
     <dependencies>

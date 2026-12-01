@@ -86,7 +86,7 @@ export class PricingComponent implements OnInit {
     {
       question: 'How is this different from AWS Skill Builder or Coursera?',
       answer:
-        'Other platforms give you videos, quizzes, or console sandboxes. RosettaCloud provisions a real, dedicated Kubernetes cluster for every student, every session. You run real commands on real infrastructure with an AI tutor that guides your thinking through hints, not answers.',
+        'Other platforms give you videos, quizzes, or console sandboxes. Cloudling provisions a real, dedicated Kubernetes cluster for every student, every session. You run real commands on real infrastructure with an AI tutor that guides your thinking through hints, not answers.',
     },
     {
       question: 'Can I switch plans later?',

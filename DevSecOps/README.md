@@ -1,6 +1,6 @@
-# RosettaCloud DevSecOps
+# Cloudling DevSecOps
 
-Infrastructure as Code (IaC), Kubernetes manifests, and container configurations for the RosettaCloud learning platform. Implements cloud-native architecture with AWS EKS, Istio service mesh, and automated CI/CD pipelines.
+Infrastructure as Code (IaC), Kubernetes manifests, and container configurations for the Cloudling learning platform. Implements cloud-native architecture with AWS EKS, Istio service mesh, and automated CI/CD pipelines.
 
 ## 🏗️ Architecture Overview
 

@@ -66,7 +66,7 @@ export class ChatbotService {
     this.sessionId = 'session-' + crypto.randomUUID() + '-' + Date.now();
     this.addMessage({
       role: 'system',
-      content: 'Connected to RosettaCloud Assistant. Ask any questions about the lab!',
+      content: 'Connected to Cloudling Assistant. Ask any questions about the lab!',
       timestamp: new Date(),
     });
   }

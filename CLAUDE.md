@@ -255,7 +255,7 @@ Unchanged by the migration:
 | `interactive-labs-build.yml` | push `DevSecOps/interactive-labs/**` | Build/push the lab-pod image to ECR |
 
 All use **GitHub OIDC** (no static AWS credentials). Account `339712964409`, region `us-east-1`,
-ECR repos `rosettacloud-*`, GitHub repo `mohamedsorour1998/RosettaCloud`.
+ECR repos `rosettacloud-*`, GitHub repo `RosettaWorks/Cloudling`.
 
 ## Frontend Configuration
 

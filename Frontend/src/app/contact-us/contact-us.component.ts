@@ -84,7 +84,7 @@ export class ContactUsComponent implements OnInit {
         "Yes, we offer a 30-day money-back guarantee on all our courses. If you're not satisfied with your purchase, you can request a refund within 30 days by contacting our support team at refunds@rosettacloud.app.",
     },
     {
-      question: 'How do I become an instructor on RosettaCloud?',
+      question: 'How do I become an instructor on Cloudling?',
       answer:
         'To become an instructor, please fill out the application form at rosettacloud.app/become-instructor or email us at instructors@rosettacloud.app with your CV, areas of expertise, and a sample course outline.',
     },

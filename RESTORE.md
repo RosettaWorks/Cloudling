@@ -1,6 +1,6 @@
-# RosettaCloud — Restore Guide
+# Cloudling — Restore Guide
 
-Everything needed to bring RosettaCloud back from zero. Run steps in order.
+Everything needed to bring Cloudling back from zero. Run steps in order.
 
 ---
 

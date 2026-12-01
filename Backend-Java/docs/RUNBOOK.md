@@ -1,4 +1,4 @@
-# RosettaCloud Backend (Spring Boot 4) — Runbook & Status
+# Cloudling Backend (Spring Boot 4) — Runbook & Status
 
 ## Status (verified)
 - 6 Maven modules build green: `shared-lib, user-service, lab-service, question-service, chat-service, analytics-service`.

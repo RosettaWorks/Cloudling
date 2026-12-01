@@ -1,4 +1,4 @@
-// k6 load test for the RosettaCloud backend (run against a deployed/staged stack).
+// k6 load test for the Cloudling backend (run against a deployed/staged stack).
 //   BASE_URL=https://api.dev.rosettacloud.app TOKEN=<jwt> k6 run Backend-Java/loadtest/backend-load.js
 //
 // Scenarios ramp to 50 VUs; thresholds gate p95 latency and error rate.

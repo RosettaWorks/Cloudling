@@ -11,7 +11,7 @@
     </parent>
 
     <artifactId>lab-service</artifactId>
-    <name>RosettaCloud Lab Service</name>
+    <name>Cloudling Lab Service</name>
     <description>Per-lab Pod/Service/Istio VirtualService lifecycle + janitor + quota gate (replaces labs_backends.py)</description>
 
     <dependencies>

@@ -1,4 +1,4 @@
-# RosettaCloud Frontend — Angular 19 → 22 Migration & FastAPI → Java Microservices Cutover Plan
+# Cloudling Frontend — Angular 19 → 22 Migration & FastAPI → Java Microservices Cutover Plan
 
 > **Single source of truth** for (a) migrating the Angular SPA from **19.2 → 20 → 21 → 22** one major at a time, and (b) cutting the SPA over from the legacy **FastAPI** monolith to the **Spring Boot 4 / Java 25** microservices behind the Istio **strangler** VirtualService, with a full **frontend testing strategy** (Vitest + Playwright + contract tests) and CI/CD.
 >
@@ -33,7 +33,7 @@ These are **material** and change the risk profile — verified against the real
 ## 1. Executive Summary, Goals, Non-Goals, Principles
 
 ### 1.1 Executive summary
-The RosettaCloud SPA is a **standalone-component Angular 19.2** app (no NgModules), zone-based with `eventCoalescing`, built by the **esbuild application builder**, tested with **Karma + Jasmine**, on **TypeScript 5.7.2 / RxJS 7.8 / zone.js 0.15**. It authenticates directly against **Cognito** (`@aws-sdk/client-cognito-identity-provider`) and stores the **ID token** in `localStorage`, attached as `Bearer` by a **functional interceptor** to every request whose URL starts with `environment.apiUrl`. It talks to a FastAPI gateway for users, labs, questions, chat, feedback, and metrics.
+The Cloudling SPA is a **standalone-component Angular 19.2** app (no NgModules), zone-based with `eventCoalescing`, built by the **esbuild application builder**, tested with **Karma + Jasmine**, on **TypeScript 5.7.2 / RxJS 7.8 / zone.js 0.15**. It authenticates directly against **Cognito** (`@aws-sdk/client-cognito-identity-provider`) and stores the **ID token** in `localStorage`, attached as `Bearer` by a **functional interceptor** to every request whose URL starts with `environment.apiUrl`. It talks to a FastAPI gateway for users, labs, questions, chat, feedback, and metrics.
 
 The migration advances the app to **Angular 22** (OnPush-by-default, `@angular/build`, Vitest, stable `httpResource`/Signal Forms, optional zoneless), and re-points its API consumption to the **Java microservices** via the strangler fig — where the only behavioural contract change visible to the browser is **RFC7807 `application/problem+json`** error bodies (vs FastAPI's `{detail}`) and **snake_case** JSON (already the case).
 

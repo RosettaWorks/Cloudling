@@ -11,7 +11,7 @@
     </parent>
 
     <artifactId>analytics-service</artifactId>
-    <name>RosettaCloud Analytics Service</name>
+    <name>Cloudling Analytics Service</name>
     <description>Public stats + admin metrics (DB-backed admin authorization) (replaces main.py metrics)</description>
 
     <dependencies>

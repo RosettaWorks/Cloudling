@@ -1,7 +1,7 @@
 import { defineConfig, devices } from '@playwright/test';
 
 /**
- * Playwright configuration for the RosettaCloud Angular SPA e2e harness.
+ * Playwright configuration for the Cloudling Angular SPA e2e harness.
  *
  * The suite is intentionally backend-independent: it serves the *production*
  * build via a tiny committed Node static server (e2e/static-server.mjs) and

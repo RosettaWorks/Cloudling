@@ -11,7 +11,7 @@
     </parent>
 
     <artifactId>user-service</artifactId>
-    <name>RosettaCloud User Service</name>
+    <name>Cloudling User Service</name>
     <description>Users, progress, weekly lab/AI quotas, Cognito backfill (replaces users_backends.py)</description>
 
     <dependencies>

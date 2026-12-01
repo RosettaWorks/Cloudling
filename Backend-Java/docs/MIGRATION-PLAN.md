@@ -1,4 +1,4 @@
-# RosettaCloud Backend → Spring Boot 4 Microservices — MASTER MIGRATION PLAN
+# Cloudling Backend → Spring Boot 4 Microservices — MASTER MIGRATION PLAN
 
 > Status: APPROVED (all six decisions = recommended defaults). Authoritative plan of record.
 > Audience: orchestrator + execution sub-agents. Every work package (WP) below is written to be
@@ -10,7 +10,7 @@
 
 ## 1. Purpose & Scope
 
-Migrate the RosettaCloud **FastAPI** backend to an **enterprise-grade Spring Boot 4.1.0 / Java 25**
+Migrate the Cloudling **FastAPI** backend to an **enterprise-grade Spring Boot 4.1.0 / Java 25**
 microservice system, using the **Strangler Fig** pattern behind the existing AWS API Gateway so the
 Python backend and the new Java services run in parallel and traffic is cut over endpoint-by-endpoint.
 

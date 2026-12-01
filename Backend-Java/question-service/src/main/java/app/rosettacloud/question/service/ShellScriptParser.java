@@ -8,7 +8,7 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 /**
- * Parses RosettaCloud question shell scripts — a faithful port of the regex logic in
+ * Parses Cloudling question shell scripts — a faithful port of the regex logic in
  * {@code questions_backends.py} (header metadata + the {@code -q}/{@code -c} bash block extraction).
  */
 public final class ShellScriptParser {

@@ -142,7 +142,7 @@ export class LabComponent implements OnInit, OnDestroy, AfterViewInit {
   readonly onboardingSteps = [
     {
       title: 'Your dedicated K8s cluster is starting',
-      body: 'RosettaCloud is provisioning a fresh Kubernetes cluster just for you. This takes about 10 seconds. You\'ll have full kubectl, docker, and helm access.',
+      body: 'Cloudling is provisioning a fresh Kubernetes cluster just for you. This takes about 10 seconds. You\'ll have full kubectl, docker, and helm access.',
       icon: 'bi-diagram-3-fill',
     },
     {

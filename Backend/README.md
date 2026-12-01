@@ -1,4 +1,4 @@
-# RosettaCloud Backend
+# Cloudling Backend
 
 > **Note (migration complete):** the FastAPI monolith that used to live in `Backend/app/` has been
 > **removed** — its REST API (users, labs, questions, chat, metrics) is now served by the Spring Boot 4 /
@@ -8,7 +8,7 @@
 > (`questions/`, synced by `questions-sync.yml`). Sections below that describe the old FastAPI
 > service/backend layers are retained only for historical reference.
 
-Python components for the RosettaCloud learning platform: the AI multi-agent system (Amazon Bedrock
+Python components for the Cloudling learning platform: the AI multi-agent system (Amazon Bedrock
 AgentCore), serverless Lambda functions, and question content.
 
 ## 🏗️ Architecture Overview

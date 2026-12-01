@@ -11,7 +11,7 @@
     </parent>
 
     <artifactId>question-service</artifactId>
-    <name>RosettaCloud Question Service</name>
+    <name>Cloudling Question Service</name>
     <description>S3 shell-script questions, parsing, and in-pod setup/check (replaces questions_backends.py)</description>
 
     <dependencies>

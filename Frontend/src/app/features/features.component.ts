@@ -60,7 +60,7 @@ export class FeaturesComponent {
     {
       title: 'Learn By Doing, Not Watching',
       description:
-        'Most platforms teach by showing you videos. RosettaCloud puts you in the environment — typing real commands, seeing real results. You learn faster and remember more.',
+        'Most platforms teach by showing you videos. Cloudling puts you in the environment — typing real commands, seeing real results. You learn faster and remember more.',
       icon: 'bi-lightbulb',
     },
     {

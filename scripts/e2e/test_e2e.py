@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""RosettaCloud full-stack e2e probe — exercises ALL FIVE microservices end-to-end.
+"""Cloudling full-stack e2e probe — exercises ALL FIVE microservices end-to-end.
 
 Against the k3s-deployed stack via port-forwards (see e2e-k3s.yml):
   user :8081, lab :8082, question :8083, chat :8084, analytics :8085, mock-oidc :8080, localstack :4566

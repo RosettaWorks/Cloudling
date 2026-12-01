@@ -7,7 +7,7 @@
         [class.connected]="isConnected"
         [title]="isConnected ? 'Connected' : 'Disconnected'"
       ></div>
-      <h3>RosettaCloud AI</h3>
+      <h3>Cloudling AI</h3>
     </div>
     <div class="actions">
       @if (sources.length > 0) {
@@ -74,7 +74,7 @@
             <div class="welcome-icon">
               <i class="bi bi-robot"></i>
             </div>
-            <h4>Welcome to RosettaCloud Assistant</h4>
+            <h4>Welcome to Cloudling Assistant</h4>
             <p>
               Ask me anything about your labs, assignments, or coding questions!
             </p>
@@ -108,11 +108,11 @@
           class="message-wrapper"
           [ngClass]="{ 'first-message': i === 0, 'last-message': last }"
           >
-          <!-- Skip system messages that mention "Connected to RosettaCloud Assistant" -->
+          <!-- Skip system messages that mention "Connected to Cloudling Assistant" -->
           @if (
             !(
             message.role === 'system' &&
-            message.content.includes('Connected to RosettaCloud Assistant')
+            message.content.includes('Connected to Cloudling Assistant')
             )
             ) {
             <div

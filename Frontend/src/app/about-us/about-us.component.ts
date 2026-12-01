@@ -101,7 +101,7 @@ export class AboutUsComponent implements OnInit {
       year: '2015',
       title: 'Foundation',
       description:
-        'RosettaCloud was founded in Cairo with a mission to transform education across the MENA region through accessible, high-quality learning experiences.',
+        'Cloudling was founded in Cairo with a mission to transform education across the MENA region through accessible, high-quality learning experiences.',
       icon: 'bi-flag-fill',
     },
     {
@@ -147,7 +147,7 @@ export class AboutUsComponent implements OnInit {
       id: 'fatima-ibrahim',
       name: 'Fatima Ibrahim',
       role: 'Founder & CEO',
-      bio: 'Fatima founded RosettaCloud with a vision to democratize education across the MENA region. With a background in EdTech and previous experience at leading technology companies, she has led the company through consistent growth and innovation.',
+      bio: 'Fatima founded Cloudling with a vision to democratize education across the MENA region. With a background in EdTech and previous experience at leading technology companies, she has led the company through consistent growth and innovation.',
       imageUrl: 'assets/team/fatima-ibrahim.jpg',
       socialLinks: {
         twitter: 'https://twitter.com/fatima_ibrahim',

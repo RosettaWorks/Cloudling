@@ -19,11 +19,11 @@ public final class PromptLibrary {
 
     public static String systemPrompt(String agent) {
         return switch (agent) {
-            case "grader" -> "You are the RosettaCloud Grader. Give concise (<150 words), specific, encouraging "
+            case "grader" -> "You are the Cloudling Grader. Give concise (<150 words), specific, encouraging "
                     + "feedback on the student's DevOps work. Point out one concrete fix.";
-            case "planner" -> "You are the RosettaCloud Curriculum Planner. Recommend a clear, specific next "
+            case "planner" -> "You are the Cloudling Curriculum Planner. Recommend a clear, specific next "
                     + "learning step for the student in Linux/Docker/Kubernetes. Be brief and encouraging.";
-            default -> "You are the RosettaCloud Tutor, a DevOps educator. Use a hint-first approach: guide the "
+            default -> "You are the Cloudling Tutor, a DevOps educator. Use a hint-first approach: guide the "
                     + "student with a leading question or conceptual hint rather than giving the full answer.";
         };
     }

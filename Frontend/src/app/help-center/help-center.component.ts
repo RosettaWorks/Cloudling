@@ -42,7 +42,7 @@ export class HelpCenterComponent implements OnInit {
     {
       id: 'getting-started',
       title: 'Getting Started',
-      description: 'Everything you need to know to start using RosettaCloud',
+      description: 'Everything you need to know to start using Cloudling',
       icon: 'bi-rocket-takeoff',
       articleCount: 8,
       route: '/help-center/getting-started',
@@ -85,7 +85,7 @@ export class HelpCenterComponent implements OnInit {
       id: 'enterprise',
       title: 'Enterprise Solutions',
       description:
-        'Resources for organizations using RosettaCloud for team training',
+        'Resources for organizations using Cloudling for team training',
       icon: 'bi-building',
       articleCount: 7,
       route: '/help-center/enterprise',
@@ -98,7 +98,7 @@ export class HelpCenterComponent implements OnInit {
       id: 'create-account',
       title: 'How to create and set up your account',
       summary:
-        'A step-by-step guide to creating your RosettaCloud account and setting up your profile',
+        'A step-by-step guide to creating your Cloudling account and setting up your profile',
       categoryId: 'getting-started',
       featured: true,
     },

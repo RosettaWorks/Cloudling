@@ -44,10 +44,10 @@ export class QuizComponent {
       explanation: 'ENTRYPOINT defines the main process. CMD provides default arguments. Together they form the container\'s startup command.',
     },
     {
-      q: 'Which tool does RosettaCloud use to auto-provision spot K8s nodes?',
+      q: 'Which tool does Cloudling use to auto-provision spot K8s nodes?',
       options: ['Cluster Autoscaler', 'Karpenter', 'HPA', 'VPA'],
       correct: 1,
-      explanation: 'RosettaCloud uses Karpenter with a custom NodePool (t3.xlarge, spot). It scales to zero overnight and provisions new nodes in seconds.',
+      explanation: 'Cloudling uses Karpenter with a custom NodePool (t3.xlarge, spot). It scales to zero overnight and provisions new nodes in seconds.',
     },
   ];
 
@@ -79,7 +79,7 @@ export class QuizComponent {
   }
 
   get shareText(): string {
-    return `I scored ${this.score}/5 on the RosettaCloud K8s quiz! Test your Kubernetes knowledge: dev.rosettacloud.app/quiz 🚀 #Kubernetes #DevOps #CloudEngineering`;
+    return `I scored ${this.score}/5 on the Cloudling K8s quiz! Test your Kubernetes knowledge: dev.rosettacloud.app/quiz 🚀 #Kubernetes #DevOps #CloudEngineering`;
   }
 
   copyShare(): void {

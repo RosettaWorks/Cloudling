@@ -16,8 +16,8 @@
     <version>0.1.0-SNAPSHOT</version>
     <packaging>pom</packaging>
 
-    <name>RosettaCloud Backend Parent</name>
-    <description>Enterprise Spring Boot 4 microservices migration of the RosettaCloud backend</description>
+    <name>Cloudling Backend Parent</name>
+    <description>Enterprise Spring Boot 4 microservices migration of the Cloudling backend</description>
 
     <properties>
         <java.version>25</java.version>

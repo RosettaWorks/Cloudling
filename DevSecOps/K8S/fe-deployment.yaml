@@ -3,7 +3,7 @@
 #
 # ⚠️ INTEGRATOR FLAG (image): per §8 the image below is the canonical unprivileged nginx
 #    base `nginxinc/nginx-unprivileged:alpine` (listens :8080, non-root). That STOCK image
-#    serves nginx's default page, NOT the RosettaCloud SPA. The REAL production image
+#    serves nginx's default page, NOT the Cloudling SPA. The REAL production image
 #    `…/rosettacloud-frontend` is ALREADY a hardened non-root nginx on :8080
 #    (Frontend/Dockerfile: nginx:1.27-alpine, USER 1000, RO-rootfs-ready) and is what the
 #    ACTIVE pipeline (frontend-deploy.yml) deploys and SPA-smoke-tests. Before any real EKS

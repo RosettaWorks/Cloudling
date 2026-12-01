@@ -1,6 +1,6 @@
-# RosettaCloud Frontend
+# Cloudling Frontend
 
-Modern Angular 19 single-page application (SPA) for the RosettaCloud learning platform, featuring interactive lab environments, AI-powered chatbot with multimodal support, and real-time progress tracking.
+Modern Angular 19 single-page application (SPA) for the Cloudling learning platform, featuring interactive lab environments, AI-powered chatbot with multimodal support, and real-time progress tracking.
 
 ## 🏗️ Architecture Overview
 

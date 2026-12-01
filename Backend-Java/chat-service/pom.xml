@@ -11,7 +11,7 @@
     </parent>
 
     <artifactId>chat-service</artifactId>
-    <name>RosettaCloud Chat Service</name>
+    <name>Cloudling Chat Service</name>
     <description>AgentCore/Bedrock Nova Lite 2 chat proxy with Redis sessions, rate limiting, AI quota gate</description>
 
     <dependencies>
