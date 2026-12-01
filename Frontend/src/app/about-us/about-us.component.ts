@@ -38,142 +38,85 @@ interface ValueItem {
   styleUrl: './about-us.component.scss',
 })
 export class AboutUsComponent implements OnInit {
-  // Company founding year for calculating years of service
-  foundingYear = 2015;
   currentYear: number = new Date().getFullYear();
-  yearsActive: number = this.currentYear - this.foundingYear;
 
-  // Key stats for the company
+  // What Cloudling is, in facts (no audience or growth figures until there are measured ones)
   stats = [
-    { value: '50k+', label: 'Students Worldwide', icon: 'bi-people-fill' },
-    {
-      value: this.yearsActive + '+',
-      label: 'Years of Excellence',
-      icon: 'bi-calendar-check-fill',
-    },
-    { value: '25+', label: 'Countries Reached', icon: 'bi-globe-americas' },
-    { value: '120+', label: 'Team Members', icon: 'bi-person-workspace' },
+    { value: '1', label: 'Real cloud lab per learner', icon: 'bi-hdd-stack-fill' },
+    { value: '3', label: 'AI agents: tutor, grader, planner', icon: 'bi-robot' },
+    { value: 'Top 50', label: 'AWS AIdeas 2025 (as RosettaCloud)', icon: 'bi-trophy-fill' },
   ];
 
   // Core values section
   coreValues: ValueItem[] = [
     {
-      icon: 'bi-lightbulb-fill',
-      title: 'Innovation',
+      icon: 'bi-terminal-fill',
+      title: 'Learn by Doing',
       description:
-        'We embrace emerging technologies and pedagogical approaches to create learning experiences that are effective, engaging, and forward-thinking.',
+        'Every lab is a real environment: VS Code, a Docker daemon and a Kubernetes cluster of your own. No simulations and no shared sandboxes.',
+    },
+    {
+      icon: 'bi-lightbulb-fill',
+      title: 'Hints Before Answers',
+      description:
+        'The AI tutor guides you with hints first, so you work the problem out yourself instead of copying a solution.',
     },
     {
       icon: 'bi-globe',
       title: 'Accessibility',
       description:
-        'We believe quality education should be accessible to all, regardless of location, language, or background. We design our platform to be inclusive and supportive.',
-    },
-    {
-      icon: 'bi-stars',
-      title: 'Excellence',
-      description:
-        'We strive for excellence in everything we do, from course content and platform reliability to student support and instructor development.',
-    },
-    {
-      icon: 'bi-people',
-      title: 'Community',
-      description:
-        'We foster a supportive, collaborative learning community where students and instructors can connect, share knowledge, and grow together.',
+        'Quality cloud training should be reachable from anywhere with a browser, regardless of location or background.',
     },
     {
       icon: 'bi-shield-check',
       title: 'Integrity',
       description:
-        'We operate with transparency, honesty, and ethical standards that build trust with our students, instructors, and partners.',
-    },
-    {
-      icon: 'bi-arrow-repeat',
-      title: 'Continuous Learning',
-      description:
-        'We practice what we teach by continuously learning, adapting, and improving our platform and approaches based on feedback and research.',
+        'We say what the platform does today and nothing more, and we keep learners\' data to what the labs need.',
     },
   ];
 
-  // Company milestones for timeline
+  // Milestones (dated from the repository and the AIdeas result)
   milestones: MilestoneItem[] = [
     {
-      year: '2015',
-      title: 'Foundation',
+      year: '2025',
+      title: 'First Version',
       description:
-        'Cloudling was founded in Cairo with a mission to transform education across the MENA region through accessible, high-quality learning experiences.',
+        'Built as RosettaCloud: a real cloud lab in the browser for every learner, with an AI tutor.',
       icon: 'bi-flag-fill',
     },
     {
-      year: '2017',
-      title: 'First 10,000 Students',
+      year: '2025',
+      title: 'AWS AIdeas 2025 Finalist',
       description:
-        'Reached our first major milestone of 10,000 enrolled students and expanded our course offerings to cover technical and professional skills.',
-      icon: 'bi-people-fill',
+        'RosettaCloud reached the top 50 of AWS AIdeas 2025.',
+      icon: 'bi-trophy-fill',
     },
     {
-      year: '2018',
-      title: 'Mobile App Launch',
+      year: '2026',
+      title: 'Rebuilt on Microservices',
       description:
-        'Launched our mobile application to enable learning on-the-go, making education more accessible to students with limited computer access.',
-      icon: 'bi-phone-fill',
+        'The backend moved to Spring Boot 4 microservices on Java 25, with Amazon Nova on Bedrock AgentCore for the tutor, grader and planner agents.',
+      icon: 'bi-diagram-3-fill',
     },
     {
-      year: '2020',
-      title: 'Regional Expansion',
+      year: '2026',
+      title: 'Renamed Cloudling',
       description:
-        'Expanded operations across the Middle East and North Africa, offering localized content and support in multiple languages.',
-      icon: 'bi-geo-alt-fill',
-    },
-    {
-      year: '2022',
-      title: 'Enterprise Solutions',
-      description:
-        'Introduced enterprise learning solutions for organizations looking to upskill their workforce with customized training programs.',
-      icon: 'bi-building-fill',
-    },
-    {
-      year: this.currentYear.toString(),
-      title: 'AI-Enhanced Learning',
-      description:
-        'Integrated AI-powered learning tools to provide personalized learning paths and adaptive content for every student.',
-      icon: 'bi-robot',
+        'RosettaCloud became Cloudling, built by RosettaWorks.',
+      icon: 'bi-cloud-fill',
     },
   ];
 
-  // Leadership team
+  // Founder
   leadershipTeam: TeamMember[] = [
     {
-      id: 'fatima-ibrahim',
-      name: 'Fatima Ibrahim',
-      role: 'Founder & CEO',
-      bio: 'Fatima founded Cloudling with a vision to democratize education across the MENA region. With a background in EdTech and previous experience at leading technology companies, she has led the company through consistent growth and innovation.',
-      imageUrl: 'assets/team/fatima-ibrahim.jpg',
+      id: 'mohamed-sorour',
+      name: 'Mohamed Sorour',
+      role: 'Founder',
+      bio: 'Senior DevOps engineer in Cairo, Egypt. CKA, AWS DevOps Engineer Professional, AWS Solutions Architect Associate, Terraform Associate, RHCSA and Google Cloud Associate Cloud Engineer; AWS Community Builder and DevOpsDays Cairo 2024 speaker.',
+      imageUrl: '/Formal-Personal.jpeg',
       socialLinks: {
-        twitter: 'https://twitter.com/fatima_ibrahim',
-        linkedin: 'https://linkedin.com/in/fatimaibrahim',
-      },
-    },
-    {
-      id: 'omar-hassan',
-      name: 'Omar Hassan',
-      role: 'Chief Technology Officer',
-      bio: 'Omar leads our technology strategy and engineering teams. His expertise in scalable architecture and AI has been instrumental in building our platform to serve millions of learners while maintaining a personalized experience.',
-      imageUrl: 'assets/team/omar-hassan.jpg',
-      socialLinks: {
-        linkedin: 'https://linkedin.com/in/omarhassan',
-        github: 'https://github.com/omarhassan',
-      },
-    },
-    {
-      id: 'nadia-el-said',
-      name: 'Dr. Nadia El-Said',
-      role: 'Chief Academic Officer',
-      bio: 'With a PhD in Education and extensive experience in curriculum development, Dr. El-Said ensures our academic content meets the highest standards of quality and effectiveness, while being culturally relevant to our diverse student base.',
-      imageUrl: 'assets/team/nadia-elsaid.jpg',
-      socialLinks: {
-        twitter: 'https://twitter.com/dr_nadia_elsaid',
-        linkedin: 'https://linkedin.com/in/dr-nadia-elsaid',
+        linkedin: 'https://www.linkedin.com/in/mohamedsorour1998/',
       },
     },
   ];

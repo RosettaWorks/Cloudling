@@ -51,7 +51,7 @@ export class TermsOfServiceComponent implements OnInit {
       title: '1. Acceptance of Terms',
       content: [
         'By accessing or using our platform, you agree to be bound by these Terms of Service and all applicable laws and regulations. If you do not agree with any of these terms, you are prohibited from using or accessing this platform.',
-        'These Terms of Service govern your use of our educational platform, website, and services (collectively referred to as "the Platform"). These terms constitute a legally binding agreement between you and RosettaCloud Learning.',
+        'These Terms of Service govern your use of our educational platform, website, and services (collectively referred to as "the Platform"). Cloudling is operated by RosettaWorks ("RosettaWorks," "we," "us"). These terms constitute a legally binding agreement between you and RosettaWorks.',
       ],
       highlightedBox:
         'By creating an account or using our services, you acknowledge that you have read, understood, and agree to be bound by these terms.',
@@ -81,7 +81,7 @@ export class TermsOfServiceComponent implements OnInit {
       id: 'platform-access',
       title: '3. Platform Access and Use',
       content: [
-        'RosettaCloud grants you a limited, non-exclusive, non-transferable, and revocable license to access and use the Platform for educational and personal purposes in accordance with these Terms of Service.',
+        'RosettaWorks grants you a limited, non-exclusive, non-transferable, and revocable license to access and use the Platform for educational and personal purposes in accordance with these Terms of Service.',
       ],
       subsections: [
         {
@@ -103,13 +103,13 @@ export class TermsOfServiceComponent implements OnInit {
       id: 'content',
       title: '4. Content and Intellectual Property',
       content: [
-        'The Platform contains content owned by RosettaCloud and its licensors, including text, graphics, videos, course materials, and other intellectual property. All content is protected by copyright, trademark, and other intellectual property laws.',
+        'The Platform contains content owned by RosettaWorks and its licensors, including text, graphics, videos, course materials, and other intellectual property. All content is protected by copyright, trademark, and other intellectual property laws.',
       ],
       subsections: [
         {
           title: '4.1 User-Generated Content',
           content: [
-            'You retain ownership of any content you create and submit to the Platform. By submitting content, you grant RosettaCloud a worldwide, non-exclusive, royalty-free license to use, reproduce, modify, publish, and distribute your content for the purposes of operating and improving the Platform.',
+            'You retain ownership of any content you create and submit to the Platform. By submitting content, you grant RosettaWorks a worldwide, non-exclusive, royalty-free license to use, reproduce, modify, publish, and distribute your content for the purposes of operating and improving the Platform.',
           ],
         },
         {
@@ -159,7 +159,7 @@ export class TermsOfServiceComponent implements OnInit {
       id: 'limitations',
       title: '7. Limitations of Liability',
       content: [
-        'To the maximum extent permitted by law, RosettaCloud shall not be liable for any indirect, incidental, special, consequential, or punitive damages resulting from your use of or inability to use the Platform.',
+        'To the maximum extent permitted by law, RosettaWorks shall not be liable for any indirect, incidental, special, consequential, or punitive damages resulting from your use of or inability to use the Platform.',
       ],
       subsections: [
         {
