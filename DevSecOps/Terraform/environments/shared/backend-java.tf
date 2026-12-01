@@ -164,7 +164,8 @@ resource "aws_iam_role" "e2e_tester" {
       Action    = "sts:AssumeRoleWithWebIdentity"
       Condition = {
         StringEquals = { "token.actions.githubusercontent.com:aud" = "sts.amazonaws.com" }
-        StringLike   = { "token.actions.githubusercontent.com:sub" = "repo:RosettaWorks@363134384/Cloudling@1014000514:*"   # GitHub immutable subject (owner@id/repo@id) }
+        # GitHub's immutable OIDC subject (owner@id/repo@id): RosettaWorks repos issue tokens in this form.
+        StringLike = { "token.actions.githubusercontent.com:sub" = "repo:RosettaWorks@363134384/Cloudling@1014000514:*" }
       }
     }]
   })
